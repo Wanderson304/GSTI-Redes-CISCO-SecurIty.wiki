@@ -2,6 +2,8 @@
 
 O Cisco **Firepower®** 1000 Series é uma família de três plataformas de segurança NGFW (Firewall de Próxima Geração) focadas em ameaças que oferecem resiliência aos negócios por meio de uma defesa superior contra ameaças. ... As plataformas da série 1000 executam o Cisco Firepower Threat Defense (FTD).
 
+**Formação**
+
 1 - [Cisco Firepower Threat Defense](https://www.udemy.com/course/cisco-firepower-threat-defense-ftd-ngfw-implementation/) <br>
 2 - [Cisco ASA Firewall 9.X Training](https://www.udemy.com/course/cisco-asa-firewall-9x-training/) <br>
 3 - [Cisco ASA Firewall in 12 days](https://www.udemy.com/course/cisco-asa-firewall/) <br>
@@ -9,3 +11,11 @@ O Cisco **Firepower®** 1000 Series é uma família de três plataformas de segu
 5 - [Cisco ASA AnyConnect VPN](https://www.udemy.com/course/anyconnect/) <br>
 6 - [Cisco ASA VPN configuration site to site](https://www.udemy.com/course/cisco-asa-ipsec/) <br>
 7 - [Cisco ASA Firewall Lab Guide | IPSec VPN Troubleshoot](https://www.udemy.com/course/cisco-asa-firewall-lab-guide/) <br>
+
+**Outros**
+
+[11. S2S VPN on a Cisco ASA Firewall](https://www.youtube.com/watch?v=HaqmxHbbTQw) <br>
+[How to Configure Site-2-Site IPSec VPN Between CISCO ASA Firewall](https://www.youtube.com/watch?v=s7bQ9p8eZ00) <br>
+[Static NAT Port Forwarding on Cisco ASA 9.X (Manual NAT/ Twice NAT) Src Port by Khurram Nawaz](https://www.youtube.com/watch?v=jcDwCkK3vJ8) <br>
+
+
