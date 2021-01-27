@@ -8,14 +8,14 @@ O Cisco **Firepower®** 1000 Series é uma família de três plataformas de segu
 2 - [Cisco ASA Firewall 9.X Training](https://www.udemy.com/course/cisco-asa-firewall-9x-training/) <br>
 3 - [Cisco ASA Firewall in 12 days](https://www.udemy.com/course/cisco-asa-firewall/) <br>
 4 - [Implementing a Cisco ASA Firewall 9.X - All - in - One](https://www.udemy.com/course/implementing-a-cisco-asa-firewall-9x-all-in-one/) <br>
+
+**VPN**
+
 5 - [Cisco ASA AnyConnect VPN](https://www.udemy.com/course/anyconnect/) <br>
 6 - [Cisco ASA VPN configuration site to site](https://www.udemy.com/course/cisco-asa-ipsec/) <br>
 7 - [Cisco ASA Firewall Lab Guide | IPSec VPN Troubleshoot](https://www.udemy.com/course/cisco-asa-firewall-lab-guide/) <br>
+8 - [11. S2S VPN on a Cisco ASA Firewall](https://www.youtube.com/watch?v=HaqmxHbbTQw) <br>
+9 - [How to Configure Site-2-Site IPSec VPN Between CISCO ASA Firewall](https://www.youtube.com/watch?v=s7bQ9p8eZ00) <br>
+10 - [Static NAT Port Forwarding on Cisco ASA 9.X (Manual NAT/ Twice NAT) Src Port by Khurram Nawaz](https://www.youtube.com/watch?v=jcDwCkK3vJ8) <br>
 
 **Outros**
-
-[11. S2S VPN on a Cisco ASA Firewall](https://www.youtube.com/watch?v=HaqmxHbbTQw) <br>
-[How to Configure Site-2-Site IPSec VPN Between CISCO ASA Firewall](https://www.youtube.com/watch?v=s7bQ9p8eZ00) <br>
-[Static NAT Port Forwarding on Cisco ASA 9.X (Manual NAT/ Twice NAT) Src Port by Khurram Nawaz](https://www.youtube.com/watch?v=jcDwCkK3vJ8) <br>
-
-
