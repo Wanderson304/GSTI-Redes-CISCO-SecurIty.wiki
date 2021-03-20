@@ -19,3 +19,7 @@ O Cisco **Firepower®** 1000 Series é uma família de três plataformas de segu
 10 - [Static NAT Port Forwarding on Cisco ASA 9.X (Manual NAT/ Twice NAT) Src Port by Khurram Nawaz](https://www.youtube.com/watch?v=jcDwCkK3vJ8) <br>
 
 **Outros**
+
+[]() <br>
+[]() <br>
+[]() <br>
