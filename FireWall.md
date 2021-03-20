@@ -20,6 +20,6 @@ O Cisco **Firepower®** 1000 Series é uma família de três plataformas de segu
 
 **Outros**
 
-[]() <br>
-[]() <br>
+[Aprendendo a configurar um Firewall pelo Packet Tracer da Cisco](https://www.youtube.com/watch?v=gOmrso1El-o&t=505s) <br>
+[Configurando Firewall Cisco Packet Tracer 7.2](https://www.youtube.com/watch?v=95UrbATFxEc&t=12s) <br>
 []() <br>
