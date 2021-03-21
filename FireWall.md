@@ -22,4 +22,12 @@ O Cisco **Firepower®** 1000 Series é uma família de três plataformas de segu
 
 [Aprendendo a configurar um Firewall pelo Packet Tracer da Cisco](https://www.youtube.com/watch?v=gOmrso1El-o&t=505s) <br>
 [Configurando Firewall Cisco Packet Tracer 7.2](https://www.youtube.com/watch?v=95UrbATFxEc&t=12s) <br>
-[]() <br>
+[Configuring Dynamic NAT and Static NAT on ASA 5505 Firewall, P.T. v. 7.2](https://www.youtube.com/watch?v=iNESd1I8E88) <br>
+[NAT and Static NAT on Cisco ASA Firewall 5505(Full Video)](https://www.youtube.com/watch?v=hNrpFK0FE3s) <br>
+[Configure Nat and Access list ASA 5505](https://www.youtube.com/watch?v=wYt5_3m7800) <br>
+
+[Configuring Network Address Translation (NAT) | Cisco ASA Firewalls](https://www.youtube.com/watch?v=R-aupnzOwTQ) <br>
+[How to Configure Static NAT on a Cisco ASA: Cisco ASA Training 101](https://www.youtube.com/watch?v=3N92BYZM79A) <br>
+[INE Live Webinar : Understanding and Implementing NAT on Cisco ASA Firewall](https://www.youtube.com/watch?v=McPWgBdMqfQ) <br>
+[Cisco ASA Internet Access Configuration using ASDM](https://www.youtube.com/watch?v=_0D8DlkdRRA) <br>
+
