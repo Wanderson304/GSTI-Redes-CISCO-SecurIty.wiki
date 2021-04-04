@@ -9,6 +9,9 @@ O Cisco **Firepower®** 1000 Series é uma família de três plataformas de segu
 3 - [Cisco ASA Firewall in 12 days](https://www.udemy.com/course/cisco-asa-firewall/) <br>
 4 - [Implementing a Cisco ASA Firewall 9.X - All - in - One](https://www.udemy.com/course/implementing-a-cisco-asa-firewall-9x-all-in-one/) <br>
 
+4.1 - [Cisco ASA Firewall](https://www.youtube.com/watch?v=mpDHDXFB2tw&list=PLXiEnfq3J9snSMmoJcZRALm6u49kc_5-X) <br>
+4.1 - [ASA Firewall Complete Training ](https://www.youtube.com/watch?v=FL-UOige3Us&list=PLIzbb4Emlakvmr-7VHoGAwK_aJaS9FNPI) <br>
+
 **VPN**
 
 5 - [Cisco ASA AnyConnect VPN](https://www.udemy.com/course/anyconnect/) <br>
@@ -18,10 +21,10 @@ O Cisco **Firepower®** 1000 Series é uma família de três plataformas de segu
 9 - [How to Configure Site-2-Site IPSec VPN Between CISCO ASA Firewall](https://www.youtube.com/watch?v=s7bQ9p8eZ00) <br>
 10 - [Static NAT Port Forwarding on Cisco ASA 9.X (Manual NAT/ Twice NAT) Src Port by Khurram Nawaz](https://www.youtube.com/watch?v=jcDwCkK3vJ8) <br>
 
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
+11 - [Cisco ASA 5500 Site To Site VPN](https://www.youtube.com/watch?v=lGbsQJOxjsI) <br>
+12 - []() <br>
+13 - []() <br>
+14 - []() <br>
 []() <br>
 []() <br>
 []() <br>
@@ -33,6 +36,7 @@ O Cisco **Firepower®** 1000 Series é uma família de três plataformas de segu
 [Configuring Dynamic NAT and Static NAT on ASA 5505 Firewall, P.T. v. 7.2](https://www.youtube.com/watch?v=iNESd1I8E88) <br>
 [NAT and Static NAT on Cisco ASA Firewall 5505(Full Video)](https://www.youtube.com/watch?v=hNrpFK0FE3s) <br>
 [Configure Nat and Access list ASA 5505](https://www.youtube.com/watch?v=wYt5_3m7800) <br>
+[ASA 5506 Configuring basic settings, Practice lab](https://www.youtube.com/watch?v=asBvihpAw2Q) <br>
 
 [Configuring Network Address Translation (NAT) | Cisco ASA Firewalls](https://www.youtube.com/watch?v=R-aupnzOwTQ) <br>
 [How to Configure Static NAT on a Cisco ASA: Cisco ASA Training 101](https://www.youtube.com/watch?v=3N92BYZM79A) <br>
