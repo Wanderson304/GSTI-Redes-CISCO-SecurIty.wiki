@@ -18,6 +18,14 @@ O Cisco **Firepower®** 1000 Series é uma família de três plataformas de segu
 9 - [How to Configure Site-2-Site IPSec VPN Between CISCO ASA Firewall](https://www.youtube.com/watch?v=s7bQ9p8eZ00) <br>
 10 - [Static NAT Port Forwarding on Cisco ASA 9.X (Manual NAT/ Twice NAT) Src Port by Khurram Nawaz](https://www.youtube.com/watch?v=jcDwCkK3vJ8) <br>
 
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+
 **Outros**
 
 [Aprendendo a configurar um Firewall pelo Packet Tracer da Cisco](https://www.youtube.com/watch?v=gOmrso1El-o&t=505s) <br>
