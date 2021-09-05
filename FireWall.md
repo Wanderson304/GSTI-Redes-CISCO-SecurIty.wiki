@@ -5,7 +5,8 @@ O Cisco **Firepower®** 1000 Series é uma família de três plataformas de segu
 **Formação**
 
 1 - [Cisco Firepower Threat Defense](https://www.udemy.com/course/cisco-firepower-threat-defense-ftd-ngfw-implementation/) <br>
-2 - [Cisco ASA Firewall 9.X Training](https://www.udemy.com/course/cisco-asa-firewall-9x-training/) <br>
+2.0 - [Cisco ASA Firewall 9.X Training](https://www.udemy.com/course/cisco-asa-firewall-9x-training/) <br>
+2.1 -[Firewall Cisco ASA](https://www.udemy.com/course/firewall-asa/?referralCode=A7900B661E2E46F1ECDD&fbclid=IwAR3OQIFYJuyQWLXaT659_6xMmkMz172m1JfcP11cpp7pfg4p2gXAJ6iid3k) <br>
 3 - [Cisco ASA Firewall in 12 days](https://www.udemy.com/course/cisco-asa-firewall/) <br>
 4 - [Implementing a Cisco ASA Firewall 9.X - All - in - One](https://www.udemy.com/course/implementing-a-cisco-asa-firewall-9x-all-in-one/) <br>
 
